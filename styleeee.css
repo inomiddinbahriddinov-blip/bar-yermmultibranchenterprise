@@ -1,0 +1,91 @@
+ .logo {
+  border-radius: 100%;
+  width: 120px;
+  height: 120px;
+}
+nav .div {
+  display: flex;
+  gap: 20px;
+}
+
+nav div .ddiv {
+  margin-left: 50px;
+  margin-top: 50px;
+}
+
+nav div div {
+  display: block;
+  text-align: center;
+  margin-left: 30px;
+}
+
+nav div .dddiv {
+  margin-top: 40px;
+  margin-left: 20px;
+  gap: 30px;
+  display: block;
+}
+
+nav .ddddiv a {
+  margin-left: 120px;
+  gap: 120px;
+  text-decoration: none;
+  font-size: x-large;
+  border: 1px solid grey;
+  padding: 5px;
+  background-color: rgb(79, 79, 242);
+  color: #fff;
+}
+
+nav .ddddiv {
+  height: 70px;
+  margin-top: 30px;
+}
+
+nav {
+  background: radial-gradient(white, lightgreen);
+  border-radius: 0% 0% 80px 80px;
+}
+
+nav div div h1 {
+  font-size: xx-large;
+  margin-left: -55px;
+}
+body {
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+body footer h3 {
+  align-items: center;
+  text-align: center;
+}
+body footer {
+  background: radial-gradient(white, green);
+  border-radius: 80px 80px 0px 0px;
+}
+body footer h2 {
+  text-align: center;
+  align-items: center;
+}
+ body ul{
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+ }
+ li{
+  color: #fff;
+  font-size: larger;
+ }
+ table,td{
+  border: 1px solid #fff;
+ }
+ table,th{
+  border: 2px solid #00f;
+ } table{
+  background: linear-gradient(45deg,#0af,grey);
+  text-align: center;
+  width: 80%;
+  margin-left: 150px;
+  height: 500px;
+ }
+

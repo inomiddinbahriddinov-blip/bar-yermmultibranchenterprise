@@ -1,0 +1,129 @@
+  body .h11 {
+     text-align: center;
+     font-size: xx-large;
+     color: #fff;
+  }
+
+  body footer h3 {
+     align-items: center;
+     text-align: center;
+  }
+
+  body footer h2 {
+     align-items: center;
+     text-align: center;
+  }
+
+  body div div img:hover {
+     transform: scale(1.2);
+  }
+
+  body footer {
+     background: radial-gradient(white, green);
+     border-radius: 80px 80px 0px 0px;
+  }
+
+  .logo {
+     border-radius: 100%;
+     width: 120px;
+     height: 120px;
+  }
+
+  nav .div {
+     display: flex;
+     gap: 20px;
+  }
+
+  nav div .ddiv {
+     margin-left: 50px;
+     margin-top: 50px;
+  }
+
+  nav div div {
+     display: block;
+     text-align: center;
+     margin-left: 30px;
+  }
+
+  nav div .dddiv {
+     margin-top: 40px;
+     margin-left: 20px;
+     gap: 30px;
+     display: block;
+  }
+
+  nav .ddddiv a {
+     margin-left: 120px;
+     gap: 120px;
+     text-decoration: none;
+     font-size: x-large;
+     border: 1px solid grey;
+     padding: 5px;
+     background-color: rgb(79, 79, 242);
+     color: #fff;
+  }
+
+  nav .ddddiv {
+     height: 70px;
+     margin-top: 30px;
+  }
+
+  nav {
+     background: radial-gradient(white, lightgreen);
+     border-radius: 0% 0% 80px 80px;
+  }
+
+  nav div div h1 {
+     font-size: xx-large;
+     margin-left: -55px;
+  }
+
+  body {
+   background:linear-gradient(135deg,#667eea,#764ba2);
+  }
+
+  .divv {
+     display: flex;
+  }
+
+  .one {
+     border: 1px solid grey;
+     width: 30%;
+     background: linear-gradient(grey,white);
+     margin-right: 50px;
+     margin-left: 50px;
+     border-radius: 50px;
+  }
+
+  .two {
+     border: 1px solid grey;
+     width: 30%;
+     background: linear-gradient(grey,white);
+     margin-right: 30px;
+     border-radius: 50px;
+  }
+  .one h2{
+   margin-left: 15px;
+   color: #0af;
+  }
+  .two h2{
+   color: #0af;
+   margin-left: 15px;
+  }
+  .one  h3{
+   margin-left: 5px;
+   color: aquamarine;
+  }
+  .two h3{
+   margin-left: 5px;
+   color: aquamarine;
+  }
+.iimg{
+   border-radius: 50px;
+   width: 300px;
+   height: 300px;
+}
+ p{
+   font-size: larger;
+   margin-left: 30px;
+ }
